@@ -13,7 +13,7 @@ class Zone extends Model
 {
     use SoftDeletes;
 
-    protected $table;
+    protected $table = 'shipping_zones';
 
     protected $fillable = [
         'name',

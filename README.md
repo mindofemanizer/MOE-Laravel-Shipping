@@ -1,6 +1,6 @@
-﻿# MOE-Laravel-Shipping
+# MOE-Laravel-Shipping
 
-Shipping module for MOE ecosystem â€” Courier, Zone, Rate.
+Shipping module for MOE ecosystem — Courier, Zone, Rate.
 
 ## Installation
 

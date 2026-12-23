@@ -13,7 +13,7 @@ class Courier extends Model
 {
     use SoftDeletes;
 
-    protected $table;
+    protected $table = 'shipping_couriers';
 
     protected $fillable = [
         'code',

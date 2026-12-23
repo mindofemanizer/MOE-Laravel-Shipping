@@ -7,9 +7,19 @@ namespace Moe\Shipping\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+/**
+ * @property int $id
+ * @property int $courier_id
+ * @property int $zone_id
+ * @property string $rate
+ * @property string|null $estimated_delivery
+ * @property bool $is_active
+ * @property \Illuminate\Support\Carbon|null $created_at
+ * @property \Illuminate\Support\Carbon|null $updated_at
+ */
 class CourierZoneRate extends Model
 {
-    protected $table;
+    protected $table = 'shipping_courier_zone_rates';
 
     protected $fillable = [
         'courier_id',
