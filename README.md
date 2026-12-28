@@ -5,7 +5,7 @@ Shipping module for MOE ecosystem — Courier, Zone, Rate.
 ## Installation
 
 ```bash
-composer require moe/laravel-shipping:dev-main
+composer require moe/laravel-shipping:^1.0
 php artisan vendor:publish --provider="Moe\Shipping\ShippingServiceProvider" --tag="shipping-config"
 php artisan vendor:publish --provider="Moe\Shipping\ShippingServiceProvider" --tag="shipping-migrations"
 php artisan migrate
@@ -72,7 +72,7 @@ return [
 
 ## Requirements
 
-- PHP ^8.2
+- PHP ^8.3
 - Laravel ^12.0|^13.0
 - `moe/laravel-core`
 
